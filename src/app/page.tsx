@@ -14,9 +14,9 @@ import { motion, useMotionValue, useSpring, useTransform, type Variants } from "
 import { ArrowUpRight, Github, Mail, MapPin, Phone, Send } from "lucide-react";
 
 const heroStats = [
-  { label: "Projets livrés", value: "+25", accentClass: "text-iris" },
+  { label: "Projets livrés", value: "+25", accentClass: "text-teal" },
   { label: "Stack maîtrisée", value: "13 techs", accentClass: "text-teal" },
-  { label: "Années d'impact", value: "+6", accentClass: "text-sunset" },
+  { label: "Années d'impact", value: "+6", accentClass: "text-teal" },
 ];
 
 const portrait = {
@@ -92,8 +92,8 @@ const projects = [
     title: "FRAISEN CTY APIs",
     description:
       "Architecture Java Spring Boot pour réserver des journées champêtres, tickets et commandes agricoles en direct.",
-    stack: ["Spring Boot", "PostgreSQL", "Flutter"],
-    link: "https://github.com/weuzy",
+    stack: ["Spring Boot", "PostgreSQL", "Flutter", "Stripe"],
+    link: "https://play.google.com/store/apps/details?id=com.weuzydev.app_fraisen&pcampaignid=web_share",
     theme: "from-[#5f5bf7] to-[#44ffcc]",
   },
   {
@@ -105,19 +105,19 @@ const projects = [
     theme: "from-[#44ffcc] to-[#ff8a45]",
   },
   {
-    title: "Innov'digital 360",
+    title: "AX Alin Xavier",
     description:
-      "Site premium vision 360° avec storytelling marque et configurateur de services communication.",
+      "Site premium vision 360° pour les services de plomberie et chauffage AX (Alin Xavier) à Charleroi",
     stack: ["Next.js", "GSAP", "Headless CMS"],
-    link: "https://innovdigital.sn",
+    link: "https://axalinxavier.be/",
     theme: "from-[#5f5bf7] to-[#ff8a45]",
   },
   {
-    title: "BestFood SuperApp",
+    title: "AL MUNAJA",
     description:
-      "Application de gestion fast-food: commandes, inventaire, et APIs Java pour dashboard franchise.",
-    stack: ["Flutter", "Spring Boot", "Stripe"],
-    link: "https://github.com/weuzy",
+      "AL MUNAJA offre une expérience spirituelle magnifique autour des Écrits de Cheikh Seydi El Hadji Malick Sy (RTA). ",
+    stack: ["Flutter", "Spring Boot", "Firebase"],
+    link: "https://play.google.com/store/apps/details?id=com.weuzydev.almunaja&pcampaignid=web_share",
     theme: "from-[#18102c] to-[#5f5bf7]",
   },
 ];
